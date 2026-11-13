@@ -28,7 +28,7 @@ The schedule lists these three, but Guest Info marks them **NO**. They're left o
 | Dr. Krishna Kanth Avalur | Table: "MOSart Semiconductors". Bio: "MOSart Labs". | As supplied. |
 | Dr. Arshad Mohammed (Poster Presentation) | Affiliation printed as "SUKHU" / "SUKHHU". | "Affiliation to be confirmed". |
 | Prof. P. Krishna Reddy | Bio and designation supplied in the updated Guest Info.pdf (Nov 2026). | Published as supplied; bio opens with "Dr.", heading says "Prof." (shown as Prof.). |
-| Dr. Fernando Ortiz-Rodríguez | Added as a third keynote speaker (Nov 2026); bio, designation and photo supplied by the organisers. No programme slot supplied. | Bio published as supplied (spacing and dashes tidied). Shown as "Keynote 03", session time to be announced. |
+| Dr. Fernando Ortiz-Rodríguez | Added as a keynote speaker (Nov 2026); bio, designation and photo supplied by the organisers. Organisers confirmed Day 1 (20 November); session time not yet supplied. | Bio published as supplied (spacing and dashes tidied). Shown as "Keynote 02 · Day 01", time to be announced. |
 | Dr. Abhishek Ranjan | Removed as Chief Guest of the inaugural session (Stage 8, organiser instruction). | Not shown anywhere on the site. No replacement named. |
 
 ## Bio edits

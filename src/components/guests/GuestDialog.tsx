@@ -38,7 +38,7 @@ export function GuestDialog({ id, onClose }: { id: string | null; onClose: () =>
           </button>
           <figure className="gdlg-photo"><Portrait id={g.id} sizes="(max-width: 760px) 70vw, 340px" eager /></figure>
           <div className="gdlg-body">
-            {roles.length === 0 && keynoteIds.includes(g.id)
+            {keynoteIds.includes(g.id) && g.category === 'academic'
               ? <p className="label gdlg-cat">Keynote speaker</p>
               : cat && <p className="label gdlg-cat">{cat.title} {cat.accent.replace(/\.$/, '')}</p>}
             <h2 className="gdlg-name" id="gdlg-name">{displayName(g)}</h2>

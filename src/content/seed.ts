@@ -1424,9 +1424,14 @@ export const seed: SiteContent = {
       "location": "Tamaulipas, Mexico",
       "bio": "Dr. Fernando Ortiz-Rodríguez is a Full Professor and Director of the Artificial Intelligence Institute at the Universidad Autónoma de Tamaulipas (UAT), a Level 1 member of Mexico’s National System of Researchers (SNII), and Strategic Advisor on IT and Artificial Intelligence for INDEX Nacional. Blending extensive private-sector leadership, including roles as IT Manager at Emerson Electric and Systems Manager at Schlumberger, with academic innovation, Dr. Ortiz-Rodríguez has edited over 45 AI books with international publishers such as Springer and Elsevier, published more than 100 Scopus-indexed papers, and founded major international conferences including KGSWC, EGETC, IBCD, and AI4S.",
       "category": "academic",
-      "roles": [],
+      "roles": [
+        {
+          "item": "day-1",
+          "label": "Keynote Speaker"
+        }
+      ],
       "verify": [
-        "Keynote programme slot not yet supplied by the organisers; shown as \"to be announced\"."
+        "Keynote on Day 1 (20 November 2026) per the organisers; session time not yet supplied, shown as \"Time to be announced\"."
       ],
       "photo": {
         "src": "assets/images/guests/fernando-ortiz-rodriguez.webp",
@@ -1802,8 +1807,8 @@ export const seed: SiteContent = {
   ],
   "keynoteIds": [
     "krishna-reddy-p",
-    "marina-tropmann-frick",
-    "fernando-ortiz-rodriguez"
+    "fernando-ortiz-rodriguez",
+    "marina-tropmann-frick"
   ],
   "schedule": [
     {

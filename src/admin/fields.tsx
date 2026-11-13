@@ -406,6 +406,9 @@ export function FileInput({ value, onChange }: { value: string; onChange: (a: As
 
 export const useOptions = (content: any): FieldCtx['options'] => useMemo(() => ({
   guests: (content?.guests ?? []).map((g: any) => ({ value: g.id, label: g.placeholder ? `${g.id} (placeholder)` : `${[g.honorific, g.name].filter(Boolean).join(' ')} · ${g.id}` })),
-  scheduleItems: (content?.schedule ?? []).flatMap((d: any) => (d.items ?? []).map((it: any) => ({ value: it.id, label: `${d.label} ${it.start} · ${it.title} (${it.id})` }))),
+  scheduleItems: (content?.schedule ?? []).flatMap((d: any) => [
+    { value: d.id, label: `${d.label} · whole day, time to be announced (${d.id})` },
+    ...(d.items ?? []).map((it: any) => ({ value: it.id, label: `${d.label} ${it.start} · ${it.title} (${it.id})` })),
+  ]),
   trackKeys: (content?.tracks ?? []).map((t: any) => ({ value: t.key, label: t.title })),
 }), [content?.guests, content?.schedule, content?.tracks]);
