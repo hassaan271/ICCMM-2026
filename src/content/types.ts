@@ -58,7 +58,7 @@ export type Lane = {
   chair?: Person; coChair?: Person; people?: Person[]; papers?: Paper[];
 };
 export type ScheduleItem = {
-  id: string; start: string; end: string; title: string; kind: ItemKind;
+  id: string; start: string; end: string; title: string; kind: ItemKind; online?: boolean;
   summary?: string; people?: Person[]; lanes?: Lane[]; pending?: string;
 };
 export type Day = { id: string; label: string; date: string; iso: string; items: ScheduleItem[] };

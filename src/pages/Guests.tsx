@@ -22,7 +22,7 @@ type Entry = { g: Guest; role: Resolved };
 // Someone with several roles appears in each session they take part in.
 const sessions: { id: string; eyebrow: string; title: string; accent: string; intro: string; match: (r: GuestRole) => boolean; view: 'gallery' | 'grid' | 'list' }[] = [
   { id: 'inaugural', eyebrow: 'Inaugural session', title: 'Inaugural', accent: 'session.', view: 'gallery', match: (r) => r.item === 'd1-inaugural',
-    intro: 'Guests of honour, special guest and distinguished guests of the inaugural session on 20 November 2026.' },
+    intro: 'Chief guest, guests of honour, special guest and distinguished guests of the inaugural session on 20 November 2026.' },
   { id: 'keynote', eyebrow: 'Keynote sessions', title: 'Keynote', accent: 'speakers.', view: 'gallery', match: (r) => r.label === 'Keynote Speaker',
     intro: 'Keynote addresses open each day of the conference.' },
   { id: 'session-chairs', eyebrow: 'Technical sessions', title: 'Session', accent: 'chairs.', view: 'grid', match: (r) => r.label.startsWith('Session Chair'),

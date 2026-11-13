@@ -77,7 +77,7 @@ function Entry({ it }: { it: ScheduleItem }) {
           dur(it.start, it.end),
         ].filter(Boolean).map((t, i) => <span key={i} className={i ? 'pg-kind-sub' : undefined}>{i ? ' · ' : ''}{t}</span>)}
       </p>
-      <h4 className="pg-title">{it.title}</h4>
+      <h4 className="pg-title">{it.title}{it.online && <span className="pg-online">Online</span>}</h4>
       {it.summary && <p className="pg-sum">{it.summary}</p>}
       {people.length > 0 && <ul className={`pg-people${people.length > 2 ? ' pg-people--grid' : ''}`}>{people.map((p) => <li key={p.name}><Who p={p} /></li>)}</ul>}
       {it.lanes && <ul className={`pg-sessions pg-sessions--${Math.min(it.lanes.length, 4)}`}>{it.lanes.map((l) => <Session key={l.title} l={l} />)}</ul>}

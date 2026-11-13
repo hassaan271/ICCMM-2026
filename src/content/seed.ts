@@ -1229,7 +1229,7 @@ export const seed: SiteContent = {
       "id": "inaugural",
       "title": "Inaugural",
       "accent": "session.",
-      "intro": "Guests of honour, special guest and distinguished guests of the inaugural session on 20 November 2026."
+      "intro": "Chief guest, guests of honour, special guest and distinguished guests of the inaugural session on 20 November 2026."
     },
     {
       "id": "ieee",
@@ -1245,6 +1245,25 @@ export const seed: SiteContent = {
     }
   ],
   "guests": [
+    {
+      "id": "navin-mittal",
+      "honorific": "Sri",
+      "name": "Navin Mittal, IAS",
+      "designation": "Special Chief Secretary to the Government of Telangana",
+      "organization": "Panchayat Raj and Rural Development Department, Government of Telangana",
+      "bio": null,
+      "category": "inaugural",
+      "roles": [
+        {
+          "item": "d1-inaugural",
+          "label": "Chief Guest"
+        }
+      ],
+      "verify": [
+        "Named as Chief Guest in the organisers' updated Day 1 schedule (Nov 2026). Bio and photo not yet supplied."
+      ],
+      "photo": null
+    },
     {
       "id": "mgpl-narayana",
       "honorific": null,
@@ -1426,12 +1445,12 @@ export const seed: SiteContent = {
       "category": "academic",
       "roles": [
         {
-          "item": "day-1",
+          "item": "d1-keynote-2",
           "label": "Keynote Speaker"
         }
       ],
       "verify": [
-        "Keynote on Day 1 (20 November 2026) per the organisers; session time not yet supplied, shown as \"Time to be announced\"."
+        "Keynote Session 2 on Day 1 (20 November 2026, 12:00 to 12:45 PM), online, per the organisers' updated Day 1 schedule (Nov 2026)."
       ],
       "photo": {
         "src": "assets/images/guests/fernando-ortiz-rodriguez.webp",
@@ -1498,23 +1517,6 @@ export const seed: SiteContent = {
         "license": "Provided by the organisers for the conference website; written consent of the guest to be confirmed",
         "verification": "Identity matched by document row (photo placed beside the guest name in Guest Info)"
       }
-    },
-    {
-      "id": "tba-inaugural-1",
-      "honorific": null,
-      "name": "",
-      "designation": null,
-      "organization": "",
-      "bio": null,
-      "category": "inaugural",
-      "roles": [
-        {
-          "item": "d1-inaugural",
-          "label": ""
-        }
-      ],
-      "placeholder": true,
-      "photo": null
     },
     {
       "id": "n-venkatesh",
@@ -1819,19 +1821,25 @@ export const seed: SiteContent = {
       "items": [
         {
           "id": "d1-registration",
-          "start": "09:30",
-          "end": "10:30",
+          "start": "09:00",
+          "end": "10:00",
           "title": "Registration",
           "kind": "registration"
         },
         {
           "id": "d1-inaugural",
-          "start": "10:30",
-          "end": "11:30",
+          "start": "10:00",
+          "end": "10:45",
           "title": "Inaugural Session",
           "kind": "ceremony",
-          "summary": "Opening of ICCMM-26 with the guests of honour, special guest and distinguished guests.",
+          "summary": "Opening of ICCMM-26 with the chief guest, guests of honour, special guest and distinguished guests.",
           "people": [
+            {
+              "name": "Sri Navin Mittal, IAS",
+              "detail": "Special Chief Secretary to the Government of Telangana, Panchayat Raj and Rural Development Department",
+              "role": "Chief Guest",
+              "guest": "navin-mittal"
+            },
             {
               "name": "Dr MGPL Narayana",
               "detail": "IEEE Hyderabad Section Chair",
@@ -1876,24 +1884,23 @@ export const seed: SiteContent = {
             },
             {
               "name": "Mr. Syed Omer Javeed",
-              "detail": "SUES",
+              "detail": "Treasurer, SUES",
               "role": "Distinguished Guest",
               "guest": "syed-omer-javeed"
             }
-          ],
-          "pending": "Chief guest yet to be Confirmed"
+          ]
         },
         {
           "id": "d1-tea-1",
-          "start": "11:30",
-          "end": "11:45",
+          "start": "10:45",
+          "end": "11:00",
           "title": "Tea Break",
           "kind": "break"
         },
         {
           "id": "d1-keynote-1",
-          "start": "11:45",
-          "end": "12:45",
+          "start": "11:00",
+          "end": "12:00",
           "title": "Keynote Session 1",
           "kind": "keynote",
           "people": [
@@ -1902,6 +1909,23 @@ export const seed: SiteContent = {
               "detail": "Professor, IIIT Hyderabad",
               "role": "Keynote Speaker",
               "guest": "krishna-reddy-p"
+            }
+          ],
+          "pending": "Keynote title to be announced."
+        },
+        {
+          "id": "d1-keynote-2",
+          "start": "12:00",
+          "end": "12:45",
+          "title": "Keynote Session 2",
+          "kind": "keynote",
+          "online": true,
+          "people": [
+            {
+              "name": "Prof Fernando Ortiz-Rodriguez",
+              "detail": "Universidad Autónoma de Tamaulipas, Mexico",
+              "role": "Keynote Speaker",
+              "guest": "fernando-ortiz-rodriguez"
             }
           ],
           "pending": "Keynote title to be announced."
@@ -2134,7 +2158,7 @@ export const seed: SiteContent = {
           "id": "d2-keynote-2",
           "start": "09:30",
           "end": "10:15",
-          "title": "Keynote Session 2",
+          "title": "Keynote Session 3",
           "kind": "keynote",
           "people": [
             {
@@ -2651,7 +2675,7 @@ export const seed: SiteContent = {
       "eyebrow": "Programme",
       "title": "Event",
       "accent": "flow.",
-      "intro": "Two days at {institution}: the inaugural session and keynotes, parallel paper sessions, the poster presentation, a panel discussion and the valedictory. Times are IST, as issued by the organisers on 29 October 2026."
+      "intro": "Two days at {institution}: the inaugural session and keynotes, parallel paper sessions, the poster presentation, a panel discussion and the valedictory. Times are IST, as issued by the organisers (Day 1 updated in November 2026)."
     },
     "cfp": {
       "eyebrow": "Call for Papers",

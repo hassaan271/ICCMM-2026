@@ -234,6 +234,7 @@ a.pg-person-n:hover { color: var(--blue); text-decoration-color: currentColor; }
 .pg-session { display: grid; align-content: start; gap: 12px; padding: 16px 0 6px; border-top: 1px solid var(--line); }
 .pg-session-t { margin: 0; display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--ink); letter-spacing: -0.015em; }
 .pg-online { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 9px; border-radius: 999px; color: var(--blue); background: var(--blue-50); }
+.pg-title .pg-online { margin-left: 10px; vertical-align: 0.35em; letter-spacing: 0.06em; }
 .pg-session-roles { display: grid; gap: 12px; margin: 0; }
 .pg-session-roles > div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 12px; }
 .pg-session-roles dt { padding-top: 3px; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }

@@ -106,6 +106,7 @@ const scheduleItem = obj({
   start: { t: 'time', label: 'Start (IST)', half: true },
   end: { t: 'time', label: 'End (IST)', half: true },
   title: s('Title', { required: true }),
+  online: { t: 'bool', label: 'Online session', opt: true },
   summary: ta('Summary', { opt: true, rows: 2 }),
   pending: s('Pending note', { opt: true, help: 'e.g. "Keynote title to be announced."' }),
   people: { t: 'list', label: 'People', of: person, opt: true, titleKey: (p) => `${p.name ?? ''}${p.role ? ' · ' + p.role : ''}`, itemLabel: 'Person', collapsed: true, newItem: () => ({ name: '' }) },
