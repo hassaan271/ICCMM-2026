@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { guestById, displayName, guestCategories } from '../../data/guests';
+import { guestById, displayName, guestCategories, keynoteIds } from '../../data/guests';
 import { href } from '../../utils/routes';
 import { lockScroll } from '../../animations/motion';
 import { GlassPanel } from '../glass/GlassPanel';
@@ -38,12 +38,20 @@ export function GuestDialog({ id, onClose }: { id: string | null; onClose: () =>
           </button>
           <figure className="gdlg-photo"><Portrait id={g.id} sizes="(max-width: 760px) 70vw, 340px" eager /></figure>
           <div className="gdlg-body">
-            {cat && <p className="label gdlg-cat">{cat.title} {cat.accent.replace(/\.$/, '')}</p>}
+            {roles.length === 0 && keynoteIds.includes(g.id)
+              ? <p className="label gdlg-cat">Keynote speaker</p>
+              : cat && <p className="label gdlg-cat">{cat.title} {cat.accent.replace(/\.$/, '')}</p>}
             <h2 className="gdlg-name" id="gdlg-name">{displayName(g)}</h2>
             <p className={`gdlg-role${g.designation ? '' : ' is-pending'}`}>{g.designation ?? 'Designation to be confirmed'}</p>
             <p className="gdlg-org">{g.organization}</p>
             {g.location && <p className="gdlg-loc"><svg className="loc-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" /><circle cx="12" cy="10" r="2.3" /></svg>{g.location}</p>}
             {g.bio ? <p className="gdlg-bio">{g.bio}</p> : <p className="gdlg-bio is-pending">Biography to be announced.</p>}
+            {g && roles.length === 0 && keynoteIds.includes(g.id) && (
+              <div className="gdlg-roles">
+                <p className="label">At ICCMM-26</p>
+                <ul><li><a href={href('speakers', `guest-${g.id}`)}><span className="gdlg-r-t">Keynote Speaker</span><span className="gdlg-r-m">Session time to be announced</span></a></li></ul>
+              </div>
+            )}
             {roles.length > 0 && (
               <div className="gdlg-roles">
                 <p className="label">At ICCMM-26</p>

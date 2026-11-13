@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { guests, confirmedGuests, displayName, type Guest, type GuestRole } from '../data/guests';
+import { guests, confirmedGuests, keynoteIds, guestById, displayName, type Guest, type GuestRole } from '../data/guests';
 import { pageText, fillText } from '../data/conference';
 import { portraitOf } from '../data/guests/image-sources';
 import { href } from '../utils/routes';
@@ -24,7 +24,7 @@ const sessions: { id: string; eyebrow: string; title: string; accent: string; in
   { id: 'inaugural', eyebrow: 'Inaugural session', title: 'Inaugural', accent: 'session.', view: 'gallery', match: (r) => r.item === 'd1-inaugural',
     intro: 'Guests of honour, special guest and distinguished guests of the inaugural session on 20 November 2026.' },
   { id: 'keynote', eyebrow: 'Keynote sessions', title: 'Keynote', accent: 'speakers.', view: 'gallery', match: (r) => r.label === 'Keynote Speaker',
-    intro: 'One keynote address opens each day of the conference.' },
+    intro: 'Keynote addresses open each day of the conference.' },
   { id: 'session-chairs', eyebrow: 'Technical sessions', title: 'Session', accent: 'chairs.', view: 'grid', match: (r) => r.label.startsWith('Session Chair'),
     intro: 'Academic representatives and IEEE Hyderabad Section members chairing the technical sessions, in session order.' },
   { id: 'panel', eyebrow: 'Panel discussion', title: 'Panel', accent: 'discussion.', view: 'list', match: (r) => r.item === 'd2-panel',
@@ -42,6 +42,15 @@ const entriesFor = (match: (r: GuestRole) => boolean, sortBySession: boolean): E
   });
   return sortBySession ? list.sort((a, b) => sessionNo(a.role.label) - sessionNo(b.role.label)) : list;
 };
+
+// Keynote speakers in programme order, including any whose session slot is still to be announced
+const keynoteEntries = (): Entry[] => keynoteIds.flatMap((id) => {
+  const g = guestById(id);
+  if (!g) return [];
+  const role = rolesOf(g).find((r) => r.label === 'Keynote Speaker')
+    ?? { item: '', label: 'Keynote Speaker', day: undefined as never, itemTitle: '', when: 'Time to be announced' };
+  return [{ g, role }];
+});
 
 /* Horizontal gallery of portrait cards */
 function Gallery({ list, open, label, anchor }: { list: Entry[]; open: (id: string) => void; label: string; anchor: (id: string) => string | undefined }) {
@@ -170,7 +179,7 @@ function Grid({ list, open, anchor }: { list: Entry[]; open: (id: string) => voi
 export function Guests() {
   const { openId, open, close } = useProfileDialog();
 
-  const blocks = sessions.map((s) => ({ ...s, list: entriesFor(s.match, s.id === 'session-chairs') })).filter((s) => s.list.length > 0);
+  const blocks = sessions.map((s) => ({ ...s, list: s.id === 'keynote' ? keynoteEntries() : entriesFor(s.match, s.id === 'session-chairs') })).filter((s) => s.list.length > 0);
   // Profile links point at #guest-<id>; only the first appearance carries the anchor.
   // Worked out once here (not during child renders, which can repeat) so the ids stay stable.
   const owner = new Map<string, string>();

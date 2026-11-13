@@ -20,7 +20,8 @@
 .speaker:hover .speaker-photo img { transform: scale(1.04); }
 .speaker-tag { font-size: var(--fs-label); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--blue); margin-bottom: 4px; }
 @media (max-width: 900px) { .speaker-grid { grid-template-columns: 1fr 1fr; } }
-.speaker-grid--keynotes { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 880px; }
+.speaker-grid--keynotes { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1180px; }
+@media (max-width: 900px) { .speaker-grid--keynotes { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .speaker-grid { grid-template-columns: 1fr; } }
 
 /* ───────── About ───────── */

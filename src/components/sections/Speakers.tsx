@@ -18,7 +18,7 @@ export function SpeakerShowcase() {
             <Eyebrow>Speakers</Eyebrow>
             <Heading text="Keynote" accent="speakers." id="speakers-title" />
           </div>
-          <p className="section-intro" data-reveal="">One keynote address opens each day of the conference. The inaugural session, IEEE Hyderabad Section and session chairs bring {confirmedGuests.length - keynoteIds.length} further confirmed guests.</p>
+          <p className="section-intro" data-reveal="">Keynote addresses open each day of the conference. The inaugural session, IEEE Hyderabad Section and session chairs bring {confirmedGuests.length - keynoteIds.length} further confirmed guests.</p>
         </div>
         <ul className="speaker-grid speaker-grid--keynotes">
           {featured.map((g) => {
@@ -28,7 +28,7 @@ export function SpeakerShowcase() {
                 <a href={profileHref(g.id)} className="speaker-link" aria-label={`${displayName(g)}, profile`}>
                   <figure className="speaker-photo"><Portrait id={g.id} sizes="(max-width: 560px) 90vw, (max-width: 900px) 45vw, 40vw" /></figure>
                   <GlassPanel kind="frost" className="speaker-info" refraction={14} blur={6}>
-                    {r && <p className="speaker-tag">{r.label} · {r.when.split(' · ')[0]}</p>}
+                    <p className="speaker-tag">{r ? `${r.label} · ${r.when.split(' · ')[0]}` : 'Keynote Speaker'}</p>
                     <h3 className="speaker-name">{displayName(g)}</h3>
                     <p className="speaker-role">{g.designation ?? 'Designation to be confirmed'}</p>
                     <p className="speaker-inst">{g.organization}</p>

@@ -1416,6 +1416,30 @@ export const seed: SiteContent = {
       }
     },
     {
+      "id": "fernando-ortiz-rodriguez",
+      "honorific": "Dr.",
+      "name": "Fernando Ortiz-Rodríguez",
+      "designation": "Artificial Intelligence Director and Full Professor",
+      "organization": "Universidad Autónoma de Tamaulipas (UAT), Mexico",
+      "location": "Tamaulipas, Mexico",
+      "bio": "Dr. Fernando Ortiz-Rodríguez is a Full Professor and Director of the Artificial Intelligence Institute at the Universidad Autónoma de Tamaulipas (UAT), a Level 1 member of Mexico’s National System of Researchers (SNII), and Strategic Advisor on IT and Artificial Intelligence for INDEX Nacional. Blending extensive private-sector leadership, including roles as IT Manager at Emerson Electric and Systems Manager at Schlumberger, with academic innovation, Dr. Ortiz-Rodríguez has edited over 45 AI books with international publishers such as Springer and Elsevier, published more than 100 Scopus-indexed papers, and founded major international conferences including KGSWC, EGETC, IBCD, and AI4S.",
+      "category": "academic",
+      "roles": [],
+      "verify": [
+        "Keynote programme slot not yet supplied by the organisers; shown as \"to be announced\"."
+      ],
+      "photo": {
+        "src": "assets/images/guests/fernando-ortiz-rodriguez.webp",
+        "src360": "assets/images/guests/fernando-ortiz-rodriguez-360.webp",
+        "w": 720,
+        "h": 900,
+        "focus": "50% 30%",
+        "source": "Photograph supplied directly by the ICCMM-26 organisers (Nov 2026), 1254×1254 source cropped to 4:5",
+        "license": "Provided by the organisers for the conference website; written consent of the guest to be confirmed",
+        "verification": "Supplied by the organisers as the portrait of Dr. Fernando Ortiz-Rodríguez."
+      }
+    },
+    {
       "id": "syed-aamer-javeed",
       "honorific": "Mr.",
       "name": "Syed Aamer Javeed",
@@ -1778,7 +1802,8 @@ export const seed: SiteContent = {
   ],
   "keynoteIds": [
     "krishna-reddy-p",
-    "marina-tropmann-frick"
+    "marina-tropmann-frick",
+    "fernando-ortiz-rodriguez"
   ],
   "schedule": [
     {
@@ -2609,7 +2634,7 @@ export const seed: SiteContent = {
       "eyebrow": "Speakers",
       "title": "Keynote",
       "accent": "speakers.",
-      "intro": "The confirmed keynote speakers of ICCMM-26. One keynote address opens each day of the conference, on 20 and 21 November 2026."
+      "intro": "The confirmed keynote speakers of ICCMM-26. Keynote addresses open each day of the conference, on 20 and 21 November 2026."
     },
     "guests": {
       "eyebrow": "Guests & speakers",

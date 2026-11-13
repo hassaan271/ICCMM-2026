@@ -26,6 +26,7 @@ All published portraits are taken from **Guest Info.docx**, supplied by the ICCM
 | Dr. K. Jaya Sankar | image15.png | none | Organiser-supplied; guest consent to confirm | none stated | Row match | 196×245 **low-res** |
 | Dr. Jyoti Singhai | image9.png | none | Organiser-supplied; guest consent to confirm | none stated | Row match | 409×511 |
 | Prof. Krishna Reddy P. | photo supplied directly by the organisers (Stage 8) | none | Organiser-supplied; guest consent to confirm | none stated | Supplied as his portrait | HD source 1122×1402 (Nov 2026), cropped to 720×900 |
+| Dr. Fernando Ortiz-Rodríguez | photo supplied directly by the organisers (Nov 2026) | none | Organiser-supplied; guest consent to confirm | none stated | Supplied as his portrait | 1254×1254 source, centre-cropped to 4:5 at 720×900 and 360×450 |
 
 Not published (marked NO, or unverified): Joginder Tanikella (image7), Sreenivas Jasti (image6), Bala Prasad Peddigari (image2) and "Dr. Merugu Laxmi" (image21). None of these files were copied into the project.
 
