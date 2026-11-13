@@ -1721,7 +1721,7 @@ export const seed: SiteContent = {
       "category": "academic",
       "roles": [
         {
-          "item": "d1-track-3",
+          "item": "d1-track-1",
           "label": "Session Chair · Session 2"
         }
       ],
@@ -1841,8 +1841,8 @@ export const seed: SiteContent = {
               "guest": "navin-mittal"
             },
             {
-              "name": "Dr MGPL Narayana",
-              "detail": "IEEE Hyderabad Section Chair",
+              "name": "Dr. M. G. P. L. Narayana",
+              "detail": "Chair, IEEE Hyderabad Section",
               "role": "Guest of Honour",
               "guest": "mgpl-narayana"
             },
@@ -1859,19 +1859,19 @@ export const seed: SiteContent = {
               "guest": "zafar-javeed"
             },
             {
-              "name": "Dr Marina Tropmann-Frick",
+              "name": "Dr. Marina Tropmann-Frick",
               "detail": "Hamburg University of Applied Sciences, Germany",
               "role": "Special Guest",
               "guest": "marina-tropmann-frick"
             },
             {
               "name": "Dr. Merugu Lakshminarayana",
-              "detail": "IEEE Hyderabad Section Conference Committee Chair",
+              "detail": "Chair, Conference Committee, IEEE Hyderabad Section",
               "role": "Distinguished Guest",
               "guest": "merugu-lakshminarayana"
             },
             {
-              "name": "Dr. Krishna Reddy P",
+              "name": "Dr. P. Krishna Reddy",
               "detail": "Professor, IIIT Hyderabad",
               "role": "Distinguished Guest",
               "guest": "krishna-reddy-p"
@@ -2002,16 +2002,7 @@ export const seed: SiteContent = {
                   "authors": "Saleha Farha; Kummari Venkatesh; J Madhavan"
                 }
               ]
-            }
-          ]
-        },
-        {
-          "id": "d1-track-3",
-          "start": "15:30",
-          "end": "17:00",
-          "title": "Technical Session 2",
-          "kind": "technical",
-          "lanes": [
+            },
             {
               "title": "Session 2",
               "track": "Track 1 · Next Gen",
@@ -2028,49 +2019,58 @@ export const seed: SiteContent = {
               },
               "papers": [
                 {
-                  "start": "15:30",
-                  "end": "15:45",
+                  "start": "14:00",
+                  "end": "14:15",
                   "id": 271,
                   "title": "Leveraging AI for Personalized Learning to Improve Educational Outcomes in Underserved Schools",
                   "authors": "D R. Shri Varshini"
                 },
                 {
-                  "start": "15:45",
-                  "end": "16:00",
+                  "start": "14:15",
+                  "end": "14:30",
                   "id": 315,
                   "title": "SkillRadar: A Unified AI-Driven Career Command Center for Predictive Skill Gap Analysis and Semantic Interview Simulation",
                   "authors": "Pallavi Lanke; Asrith Sai Lakshmipatruni; Pavani Durga Loya; Chaitanya Sai Sindhu Koki; Rahul Kotagiri"
                 },
                 {
-                  "start": "16:00",
-                  "end": "16:15",
+                  "start": "14:30",
+                  "end": "14:45",
                   "id": 379,
                   "title": "An Integrated AI Framework for Emergency Department Decision Support: Simulation, Counterfactuals, and Reinforcement Learning",
                   "authors": "Mohammad Pasha; Nuha Mushtaq; Tabassum Fathima; Zareen Begum; Mohd Umar Farooq; Nazia Tabassum"
                 },
                 {
-                  "start": "16:15",
-                  "end": "16:30",
+                  "start": "14:45",
+                  "end": "15:00",
                   "id": 393,
                   "title": "Beyond Retrieval: Execution Intelligence for Hierarchical Agentic Retrieval",
                   "authors": "Mohammed Moid; Syed Liyaqat Ahmed Ali; Syeda Fayeqa Nabeel"
                 },
                 {
-                  "start": "16:30",
-                  "end": "16:45",
+                  "start": "15:00",
+                  "end": "15:15",
                   "id": 396,
                   "title": "PoisonGuard: Cross-Learning Based Detection of Data Poisoning Attacks in Distributed Machine Learning Systems",
                   "authors": "Mohammed Hussain Abid Khan; Mohammad Sanaullah Qaseem; Mohammed Abdul Rawoof; Anam Shaik; Sarah Ali"
                 },
                 {
-                  "start": "16:45",
-                  "end": "17:00",
+                  "start": "15:15",
+                  "end": "15:30",
                   "id": 404,
                   "title": "IncidentMind: A Retrieval-Augmented Architecture for What-If Recovery Decision Support in Incident Management for IoMT-Enabled Healthcare Systems Using Deep Learning",
                   "authors": "Sowjanya P; Rahil Ahmed"
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "d1-track-3",
+          "start": "15:30",
+          "end": "17:00",
+          "title": "Technical Session 2",
+          "kind": "technical",
+          "lanes": [
             {
               "title": "Session 3",
               "track": "Track 3 · Mechatronics",
