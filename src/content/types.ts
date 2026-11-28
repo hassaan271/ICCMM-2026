@@ -19,7 +19,7 @@ export type GalleryImage = { src: string; w: number; h: number; alt: string };
 export type Poster = { src: string; caption: string; alt: string; w?: number; h?: number };
 export type DocumentFile = { title: string; description?: string; file: string; size?: number };
 
-export type GuestCategory = 'inaugural' | 'ieee' | 'academic';
+export type GuestCategory = 'inaugural' | 'ieee' | 'academic' | 'industry';
 export type GuestRole = { item: string; label: string };
 export type GuestPhoto = {
   /** Main file (≤720 px wide, 4:5) */
@@ -42,6 +42,8 @@ export type Guest = {
   organization: string;
   location?: string;
   bio: string | null;
+  /** Keynote talk, shown on the Speakers page and in the profile */
+  talk?: { title: string; abstract?: string } | null;
   category: GuestCategory;
   roles: GuestRole[];
   verify?: string[];

@@ -591,6 +591,11 @@ export const seed: SiteContent = {
       "role": "Chief Patron",
       "people": [
         {
+          "name": "Janab Mohammed Waliullah",
+          "affiliation": "Chairman, SUES",
+          "guestId": "mohammed-waliullah"
+        },
+        {
           "name": "Janab Zafar Javeed",
           "affiliation": "Hony Secretary, SUES",
           "guestId": "zafar-javeed"
@@ -756,7 +761,7 @@ export const seed: SiteContent = {
           "photo": "assets/images/committee/maniza-hijab.webp"
         },
         {
-          "name": "Nazeerunissa",
+          "name": "Nazeerunnisa",
           "affiliation": "ECED, MJCET, Hyderabad",
           "photo": "assets/images/committee/nazeerunissa.webp"
         },
@@ -811,6 +816,14 @@ export const seed: SiteContent = {
           "name": "Uma Dulhare",
           "affiliation": "IEEE Hyderabad Section",
           "photo": "assets/images/committee/uma-dulhare.webp"
+        },
+        {
+          "name": "Mohammad Haseeb Khan",
+          "affiliation": "EED, MJCET, Hyderabad"
+        },
+        {
+          "name": "Shaik Kareem Ahmmad",
+          "affiliation": "MJCET, Hyderabad"
         },
         {
           "name": "Murtuza Rizvi",
@@ -1242,6 +1255,12 @@ export const seed: SiteContent = {
       "title": "Faculty members &",
       "accent": "academic representatives.",
       "intro": "Academic representatives from partner universities and colleges, chairing the technical sessions."
+    },
+    {
+      "id": "industry",
+      "title": "Industry",
+      "accent": "guests.",
+      "intro": "Guests from industry taking part in the conference."
     }
   ],
   "guests": [
@@ -1251,7 +1270,7 @@ export const seed: SiteContent = {
       "name": "Navin Mittal, IAS",
       "designation": "Special Chief Secretary to the Government of Telangana",
       "organization": "Panchayat Raj and Rural Development Department, Government of Telangana",
-      "bio": null,
+      "bio": "Sri Navin Mittal is an Indian Administrative Service officer of the 1996 batch from the Telangana cadre. He holds a B.Tech. degree from IIT Delhi and serves as Special Chief Secretary, Panchayat Raj and Rural Development, Rural Water Supply and Rural Sanitation, Agriculture and Drainage, Government of Telangana. Throughout his career he has held positions including Principal Secretary, Secretary to Government, Commissioner, Special Collector, Director, District Collector and Magistrate, Deputy Commissioner and Project Director. He is proficient in English, Hindi and Punjabi.",
       "category": "inaugural",
       "roles": [
         {
@@ -1260,7 +1279,7 @@ export const seed: SiteContent = {
         }
       ],
       "verify": [
-        "Named as Chief Guest in the organisers' updated Day 1 schedule (Nov 2026). Bio and photo not yet supplied."
+        "Bio from the final souvenir (Nov 2026). Date of birth and the \"since\" date (printed as 28/10/2026) left out. Photo not yet supplied."
       ],
       "photo": null
     },
@@ -1344,10 +1363,10 @@ export const seed: SiteContent = {
       "id": "marina-tropmann-frick",
       "honorific": "Prof. Dr.-Ing.",
       "name": "Marina Tropmann-Frick",
-      "designation": "Professor of Data Science",
+      "designation": "Professor of Data Science, Faculty of Computer Science and Digital Society",
       "organization": "Hamburg University of Applied Sciences (HAW Hamburg), Germany",
       "location": "Hamburg, Germany",
-      "bio": "Prof. Dr.-Ing. Marina Tropmann-Frick is a Professor of Data Science at Hamburg University of Applied Sciences. Her areas of expertise include Artificial Intelligence, Machine Learning, Data Analytics, Data Mining, and Responsible AI. She is actively involved in national and international research collaborations, focusing on trustworthy AI systems and innovative digital technologies.",
+      "bio": "Prof. Dr.-Ing. Marina Tropmann-Frick is Professor of Data Science at Hamburg University of Applied Sciences (HAW Hamburg). Her research focuses on Artificial Intelligence, Data Science and Responsible AI, with particular emphasis on the development and evaluation of trustworthy AI systems in terms of human-centredness, explainability, robustness, fairness and ethical implications. Her work also covers Large Language Models, Retrieval-Augmented Generation (RAG), agentic AI systems and knowledge-based architectures, as well as the integration of heterogeneous data and AI-supported decision-making and communication systems. She combines methodological and technical research in computer science with application-oriented and interdisciplinary approaches, and is actively involved in national and international research collaborations and the scientific community.",
       "category": "inaugural",
       "roles": [
         {
@@ -1376,6 +1395,10 @@ export const seed: SiteContent = {
         "source": "HD photograph supplied directly by the ICCMM-26 organisers (Stage 9; replaces Guest Info image13.png)",
         "license": "Provided by the organisers for the conference website; written consent of the guest to be confirmed",
         "verification": "Supplied by the organisers as the portrait of Prof. Dr.-Ing. Marina Tropmann-Frick; matches the earlier Guest Info photo"
+      },
+      "talk": {
+        "title": "Rethinking Artificial Intelligence: Progress, Reliability, and Human Accountability",
+        "abstract": "Artificial intelligence is becoming part of how we learn, conduct research, and make decisions. As AI systems take on more complex tasks, a central question is what counts as progress. How can we tell whether a new capability improves outcomes in practice? What evidence do we need before delegating a task, and who remains accountable for the result? Rethinking AI means examining the relationship between technical capabilities and the contexts in which they are used. A system that performs well in one setting may be unreliable when the data, language, or needs of its users change. This makes reliability, human oversight, and representation central to how we evaluate AI. The broader question is where AI can extend human capabilities and what conditions are needed for those benefits to reach different communities."
       }
     },
     {
@@ -1408,7 +1431,7 @@ export const seed: SiteContent = {
       "name": "P. Krishna Reddy",
       "designation": "Professor, Department of Computer Science",
       "organization": "International Institute of Information Technology, Hyderabad (IIIT Hyderabad)",
-      "bio": "Prof. P. Krishna Reddy is an academic professional associated with the International Institute of Information Technology, Hyderabad (IIIT Hyderabad). He is involved in higher education and research, contributing to the academic and technological development of computer science disciplines. His association reflects a commitment to academic excellence and innovation.",
+      "bio": "Prof. P. Krishna Reddy is a faculty member at IIIT Hyderabad and Head of the Agricultural Research Center. He previously served as Program Director of ITRA-Agriculture & Food, Government of India (2013–2015), and held research positions at the University of Tokyo and Carnegie Mellon University. He holds M.Tech and Ph.D. degrees in Computer Science from Jawaharlal Nehru University, New Delhi. His research interests include Data Mining, Database Systems and IT for Agriculture. He has published approximately 189 research papers, edited eight books and secured research funding of around ₹8 crore. He is recognised for developing agricultural advisory systems including eSagu and eAgromet. eSagu, an IT-based farm-specific agro-advisory system, received the CSI-Nihilent e-Governance Project Award (2006) and the Manthan Award (2008), and was a finalist for the Stockholm Challenge Award (2008). He received the PAKDD Distinguished Service Award in 2021.",
       "category": "inaugural",
       "roles": [
         {
@@ -1421,7 +1444,7 @@ export const seed: SiteContent = {
         }
       ],
       "verify": [
-        "Bio in Guest Info opens with \"Dr. P. Krishna Reddy\"; shown as \"Prof.\" to match the table heading."
+        "Bio and keynote title from the final souvenir (Nov 2026)."
       ],
       "photo": {
         "src": "assets/images/guests/krishna-reddy-p.webp",
@@ -1432,6 +1455,10 @@ export const seed: SiteContent = {
         "source": "HD photograph supplied directly by the ICCMM-26 organisers (Nov 2026; replaces the Stage 8 photo)",
         "license": "Provided by the organisers for the conference website; written consent of the guest to be confirmed",
         "verification": "Supplied by the organisers as the portrait of Prof. P. Krishna Reddy."
+      },
+      "talk": {
+        "title": "Bridging the Lab-to-Land Gap: AI-Powered, Data-Driven Agro-Advisory Systems for Indian Agriculture",
+        "abstract": "Bridging the \"lab-to-land\" gap in Indian agriculture remains a critical challenge. While numerous IT-based advisory delivery systems have emerged over the last two decades, most fall short: pull-based systems (like call centers and web portals) exclude marginal farmers due to knowledge and communication barriers, while push-based systems (like generic SMS or radio broadcasts) lack farm-level personalization. Since 2004, our research team at IIIT Hyderabad has worked to pioneer scalable, timely, and actionable agro-advisories for every farm field in India. Building on our experience with the eSagu and village-level eSagu systems, we developed Crop Darpan, a data science and AI-powered mobile app designed to help farmers diagnose crop issues in real time. Available on the Google Play Store, Crop Darpan currently supports cotton, rice, and chili cultivation, with an intelligent alert system under active development. In this talk, I will share the experiences of building these systems and the future plans."
       }
     },
     {
@@ -1461,6 +1488,10 @@ export const seed: SiteContent = {
         "source": "Photograph supplied directly by the ICCMM-26 organisers (Nov 2026), 1254×1254 source cropped to 4:5",
         "license": "Provided by the organisers for the conference website; written consent of the guest to be confirmed",
         "verification": "Supplied by the organisers as the portrait of Dr. Fernando Ortiz-Rodríguez."
+      },
+      "talk": {
+        "title": "Embodied Intelligence: Giving Silicon a Body and Steel a Brain",
+        "abstract": "Modern manufacturing operates in the physical world, where microsecond latency, thermal limits, and sub-millimeter tolerances govern success, demanding intelligence directly on the factory floor rather than in distant cloud servers. This keynote explores the convergence of Artificial Intelligence, Microelectronics, and Mechatronics as the triad driving the transition from Industry 4.0 to Industry 5.0. By embedding edge NPUs and smart MEMS sensors into precision actuators, rigid machines evolve into adaptive, self-aware production cells capable of real-time predictive maintenance, digital-twin synchronization, and safe human-robot collaboration, transforming automated plants into resilient, sustainable, and human-centric smart factories."
       }
     },
     {
@@ -1495,7 +1526,7 @@ export const seed: SiteContent = {
       "id": "syed-omer-javeed",
       "honorific": "Mr.",
       "name": "Syed Omer Javeed",
-      "designation": "Member, Board of Governors (BoG)",
+      "designation": "Treasurer, SUES",
       "organization": "Sultan-ul-Uloom Educational Society",
       "bio": "Mr. Syed Omer Javeed is associated with Sultan-ul-Uloom Educational Society and serves as a member of the Governing Body of Muffakham Jah College of Engineering and Technology.",
       "category": "inaugural",
@@ -1506,7 +1537,7 @@ export const seed: SiteContent = {
         }
       ],
       "verify": [
-        "Updated Guest Info lists \"Distinguished Guest – Board of Governors (BoG)\"; the schedule lists \"Treasurer, SUES\"."
+        "Designation follows the final souvenir programme (\"Treasurer, SUES\"); the inaugural invitation prints \"I/c Treasurer, SUES\"."
       ],
       "photo": {
         "src": "assets/images/guests/syed-omer-javeed.webp",
@@ -1517,6 +1548,52 @@ export const seed: SiteContent = {
         "license": "Provided by the organisers for the conference website; written consent of the guest to be confirmed",
         "verification": "Identity matched by document row (photo placed beside the guest name in Guest Info)"
       }
+    },
+    {
+      "id": "bala-prasad-peddigari",
+      "honorific": "Mr.",
+      "name": "Bala Prasad Peddigari",
+      "designation": "Vice Chair, IEEE Hyderabad Section; Chief Innovation Officer",
+      "organization": "Tata Consultancy Services (TCS)",
+      "bio": "Mr. Bala Prasad Peddigari serves as the Vice Chair of the IEEE Hyderabad Section. He is actively involved in supporting IEEE initiatives, professional activities and collaborative programmes within the engineering community. His contributions focus on encouraging technological advancement and strengthening engagement among industry professionals, researchers and students.",
+      "category": "ieee",
+      "roles": [
+        {
+          "item": "d2-panel",
+          "label": "Panellist"
+        },
+        {
+          "item": "d2-valedictory",
+          "label": "Guest of Honour"
+        }
+      ],
+      "verify": [
+        "Added from the final souvenir (Nov 2026). Photo not yet supplied."
+      ],
+      "photo": null
+    },
+    {
+      "id": "sreenivas-jasti",
+      "honorific": "Mr.",
+      "name": "Sreenivas Jasti",
+      "designation": "Treasurer, IEEE Hyderabad Section; Delivery Head, Communications & Media",
+      "organization": "Tata Consultancy Services (TCS)",
+      "bio": "Mr. Sreenivas Jasti serves as the Treasurer of the IEEE Hyderabad Section and holds leadership responsibilities in delivery management and program management. His professional expertise includes technology delivery, strategic planning and organisational management. He actively contributes to IEEE activities and initiatives that strengthen professional engagement within the technology community.",
+      "category": "ieee",
+      "roles": [
+        {
+          "item": "d2-panel",
+          "label": "Panellist"
+        },
+        {
+          "item": "d2-valedictory",
+          "label": "Distinguished Guest"
+        }
+      ],
+      "verify": [
+        "Added from the final souvenir (Nov 2026). Photo not yet supplied."
+      ],
+      "photo": null
     },
     {
       "id": "n-venkatesh",
@@ -1580,10 +1657,10 @@ export const seed: SiteContent = {
     {
       "id": "moiz-m",
       "honorific": "Dr.",
-      "name": "Moiz M.",
+      "name": "Salman Abdul Moiz",
       "designation": "Executive Committee (Execom) Member",
       "organization": "University of Hyderabad (UOH)",
-      "bio": "Dr. Moiz M. is an academic professional associated with the University of Hyderabad. His academic involvement contributes to higher education, research and the advancement of knowledge across technical and interdisciplinary domains.",
+      "bio": "Dr. Salman Abdul Moiz is an academic professional associated with the University of Hyderabad. His academic involvement contributes to higher education, research and the advancement of knowledge across technical and interdisciplinary domains.",
       "category": "ieee",
       "roles": [
         {
@@ -1592,8 +1669,7 @@ export const seed: SiteContent = {
         }
       ],
       "verify": [
-        "Name appears incomplete. The schedule lists \"Dr Salman Abdul Moiz, UoH\" as Session 6 chair; assumed to be the same person. Please confirm the full name.",
-        "Bio sentence \"Further details regarding his department, research interests and professional contributions are to be confirmed.\" removed from display."
+        "Full name confirmed by the final souvenir (Nov 2026). Profile ID kept as \"moiz-m\" so existing links and photo still work."
       ],
       "photo": {
         "src": "assets/images/guests/moiz-m.webp",
@@ -1670,10 +1746,6 @@ export const seed: SiteContent = {
       "roles": [
         {
           "item": "d2-parallel-a",
-          "label": "Session Chair · Session 7"
-        },
-        {
-          "item": "d2-parallel-b",
           "label": "Session Chair · Session 8"
         }
       ],
@@ -1790,20 +1862,22 @@ export const seed: SiteContent = {
       }
     },
     {
-      "id": "tba-valedictory-1",
-      "honorific": null,
-      "name": "",
-      "designation": null,
-      "organization": "",
-      "bio": null,
-      "category": "inaugural",
+      "id": "shaheed-hassan",
+      "honorific": "Mr.",
+      "name": "Shaheed Hassan",
+      "designation": "Founder & CEO",
+      "organization": "AIILA Innovations Private Limited, Hyderabad",
+      "bio": "Mr. Shaheed Hassan is a deep-tech entrepreneur and aerospace technology leader at AIILA Innovations, Hyderabad, which builds \"the brain of assets\" for defence and space. His role encompasses strategic planning, operational management and promoting B2B and B2G excellence to ensure the company’s growth and impact. As a global entrepreneur at the World Business Angels Investment Forum for over two years, he connects with global stakeholders to foster innovation and collaboration. His expertise in Web 3.0, change management and strategic thinking complements his commitment to creating sustainable, value-driven solutions that empower industries and communities worldwide.",
+      "category": "industry",
       "roles": [
         {
           "item": "d2-valedictory",
-          "label": ""
+          "label": "Chief Guest"
         }
       ],
-      "placeholder": true,
+      "verify": [
+        "Souvenir programme: \"Founder, CEO, AIILA Innovations Private Limited\". Souvenir bio: \"Co-Founder and Chief Operating Officer of Aiila Innovations\". Designation follows the programme. Photo not yet supplied."
+      ],
       "photo": null
     }
   ],
@@ -1829,7 +1903,7 @@ export const seed: SiteContent = {
         {
           "id": "d1-inaugural",
           "start": "10:00",
-          "end": "10:45",
+          "end": "11:00",
           "title": "Inaugural Session",
           "kind": "ceremony",
           "summary": "Opening of ICCMM-26 with the chief guest, guests of honour, special guest and distinguished guests.",
@@ -1892,26 +1966,26 @@ export const seed: SiteContent = {
         },
         {
           "id": "d1-tea-1",
-          "start": "10:45",
-          "end": "11:00",
+          "start": "11:00",
+          "end": "11:15",
           "title": "Tea Break",
           "kind": "break"
         },
         {
           "id": "d1-keynote-1",
-          "start": "11:00",
+          "start": "11:15",
           "end": "12:00",
           "title": "Keynote Session 1",
           "kind": "keynote",
           "people": [
             {
-              "name": "Prof Krishna Reddy P",
+              "name": "Prof. P. Krishna Reddy",
               "detail": "Professor, IIIT Hyderabad",
               "role": "Keynote Speaker",
               "guest": "krishna-reddy-p"
             }
           ],
-          "pending": "Keynote title to be announced."
+          "summary": "Bridging the Lab-to-Land Gap: AI-Powered, Data-Driven Agro-Advisory Systems for Indian Agriculture"
         },
         {
           "id": "d1-keynote-2",
@@ -1922,13 +1996,13 @@ export const seed: SiteContent = {
           "online": true,
           "people": [
             {
-              "name": "Prof Fernando Ortiz-Rodriguez",
+              "name": "Dr. Fernando Ortiz-Rodríguez",
               "detail": "Universidad Autónoma de Tamaulipas, Mexico",
               "role": "Keynote Speaker",
               "guest": "fernando-ortiz-rodriguez"
             }
           ],
-          "pending": "Keynote title to be announced."
+          "summary": "Embodied Intelligence: Giving Silicon a Body and Steel a Brain"
         },
         {
           "id": "d1-lunch",
@@ -1962,44 +2036,44 @@ export const seed: SiteContent = {
                 {
                   "start": "14:00",
                   "end": "14:15",
-                  "id": 13,
-                  "title": "Design and Implementation of a Decentralized Exchange (DEX) for Token Swapping on Ethereum",
-                  "authors": "Pavankumar Patil"
+                  "id": 144,
+                  "title": "Explainable Trust-Adaptive Human-in-the-Loop Framework for Industrial Automation Systems",
+                  "authors": "Daraqshan Fatima; Mohammad Pasha; Shifa Chishti; Mohd Umar Farooq; Ommi Zainab Alquaiti; Zareen Begum"
                 },
                 {
                   "start": "14:15",
                   "end": "14:30",
-                  "id": 144,
-                  "title": "Explainable Trust-Adaptive Human-in-the-Loop Framework for Industrial Automation Systems",
-                  "authors": "Daraqshan Fatima; Shifa Chishti; Ommi Zainab Alquaiti; Mohammad Pasha; Mohd Umar Farooq; Zareen Begum"
+                  "id": 163,
+                  "title": "Fine-tuned Feature Enhancement & Extraction EfficientNetB5 with a Deep Classification Head (FFEE-EffNet-DeepHead) Hybrid Model for Emotion Detection",
+                  "authors": "Arhan Agarwal; Saira B. Shaik; Ayush Goyal; Sanju Tiwari; Emmanuel I. Umoh"
                 },
                 {
                   "start": "14:30",
                   "end": "14:45",
-                  "id": 163,
-                  "title": "Fine-tuned Feature Enhancement & Extraction EfficientNetB5 with a Deep Classification Head (FFEE-EffNet-DeepHead) Hybrid Model for Emotion Detection",
-                  "authors": "Arhan Agarwal; Saira B. Shaik; Ayush Goyal; Sanju Tiwari; Emmanuel Umoh"
-                },
-                {
-                  "start": "14:45",
-                  "end": "15:00",
                   "id": 186,
                   "title": "Text-Based Emotion Detection Using RoBERTa: A Comparative Study",
                   "authors": "Husna Mehween; Sayyada Mubeen"
                 },
                 {
-                  "start": "15:00",
-                  "end": "15:15",
+                  "start": "14:45",
+                  "end": "15:00",
                   "id": 255,
                   "title": "Fairness Under Distribution Shift: An Empirical Cross-Model Analysis on Tabular Benchmarks",
-                  "authors": "Mohammed Abdul Rafe Sajid; Mukassir Ahmed Farooqui"
+                  "authors": "Mukassir Ahmed Farooqui; Mohammed Abdul Rafe Sajid; Akber Hussain; Abdul Raheem; Swathi Sowmya Bavirithi; Shaik Mohammed Shoaib"
+                },
+                {
+                  "start": "15:00",
+                  "end": "15:15",
+                  "id": 260,
+                  "title": "Carbon-Intelligent WWPA-DRL: Achieving Net-Zero Cloud Operations Through Multi-Objective Sustainable Scheduling",
+                  "authors": "Saleha Farha; Kummari Venkatesh; J Madhavan"
                 },
                 {
                   "start": "15:15",
                   "end": "15:30",
-                  "id": 260,
-                  "title": "Carbon-Intelligent WWPA-DRL: Achieving Net-Zero Cloud Operations Through Multi-Objective Sustainable Scheduling",
-                  "authors": "Saleha Farha; Kummari Venkatesh; J Madhavan"
+                  "id": 444,
+                  "title": "Cognitive Edge-Cloud Security: A Resource-Aware IDS For IoT",
+                  "authors": "Reifa Zian; Mohammad Pasha; Mohd Umar Farooq; Nazia Tabassum; Mariyam Malik; Khaleel Ur Rahman Khan"
                 }
               ]
             },
@@ -2021,44 +2095,44 @@ export const seed: SiteContent = {
                 {
                   "start": "14:00",
                   "end": "14:15",
-                  "id": 271,
-                  "title": "Leveraging AI for Personalized Learning to Improve Educational Outcomes in Underserved Schools",
-                  "authors": "D R. Shri Varshini"
+                  "id": 500,
+                  "title": "Toward Earlier Referral: Sequential Risk-Trajectory Modeling for ASHA-Collected Antenatal Care Data in Low-Resource Settings",
+                  "authors": "Shaik Mohammed Aayaan Shahwaiz; Afiya Fatima; Y. Vijayalata"
                 },
                 {
                   "start": "14:15",
                   "end": "14:30",
-                  "id": 315,
-                  "title": "SkillRadar: A Unified AI-Driven Career Command Center for Predictive Skill Gap Analysis and Semantic Interview Simulation",
-                  "authors": "Pallavi Lanke; Asrith Sai Lakshmipatruni; Pavani Durga Loya; Chaitanya Sai Sindhu Koki; Rahul Kotagiri"
+                  "id": 379,
+                  "title": "An Integrated AI Framework for Emergency Department Decision Support: Simulation, Counterfactuals, and Reinforcement Learning",
+                  "authors": "Nuha Mushtaq; Mohammad Pasha; Tabassum Fathima; Mohd Umar Farooq; Zareen Begum; Nazia Tabassum"
                 },
                 {
                   "start": "14:30",
                   "end": "14:45",
-                  "id": 379,
-                  "title": "An Integrated AI Framework for Emergency Department Decision Support: Simulation, Counterfactuals, and Reinforcement Learning",
-                  "authors": "Mohammad Pasha; Nuha Mushtaq; Tabassum Fathima; Zareen Begum; Mohd Umar Farooq; Nazia Tabassum"
+                  "id": 393,
+                  "title": "Beyond Retrieval: Execution Intelligence for Hierarchical Agentic Retrieval",
+                  "authors": "Mohammed Abdul Moid; Syeda Ambareen Rana; Amar Bawazeer; Syeda Fayeqa Nabeel; Mohammed Afeefuddin; Syed Liyaqat Ahmed Ali"
                 },
                 {
                   "start": "14:45",
                   "end": "15:00",
-                  "id": 393,
-                  "title": "Beyond Retrieval: Execution Intelligence for Hierarchical Agentic Retrieval",
-                  "authors": "Mohammed Moid; Syed Liyaqat Ahmed Ali; Syeda Fayeqa Nabeel"
+                  "id": 396,
+                  "title": "PoisonGuard: Cross-Learning Based Detection of Data Poisoning Attacks in Distributed Machine Learning Systems",
+                  "authors": "Mohammad Sanaullah Qaseem; Mohammed Abdul Rawoof; Mohammed Hussain Abid Khan; Anam Shaikh; Sarah Ali"
                 },
                 {
                   "start": "15:00",
                   "end": "15:15",
-                  "id": 396,
-                  "title": "PoisonGuard: Cross-Learning Based Detection of Data Poisoning Attacks in Distributed Machine Learning Systems",
-                  "authors": "Mohammed Hussain Abid Khan; Mohammad Sanaullah Qaseem; Mohammed Abdul Rawoof; Anam Shaik; Sarah Ali"
+                  "id": 404,
+                  "title": "IncidentMind: A Retrieval-Augmented Architecture for What-If Recovery Decision Support in Incident Management for IoMT-Enabled Healthcare Systems Using Deep Learning",
+                  "authors": "Sowjanya P; Rahil Ahmed"
                 },
                 {
                   "start": "15:15",
                   "end": "15:30",
-                  "id": 404,
-                  "title": "IncidentMind: A Retrieval-Augmented Architecture for What-If Recovery Decision Support in Incident Management for IoMT-Enabled Healthcare Systems Using Deep Learning",
-                  "authors": "Sowjanya P; Rahil Ahmed"
+                  "id": 519,
+                  "title": "Hybrid Quantum-Classical Explainable Predictive Maintenance Framework Using Variational Quantum Circuits and Deep Learning for Industry 5.0 Applications",
+                  "authors": "Aravelli S L K Gopalamma; Karamsetti Sujatha"
                 }
               ]
             }
@@ -2091,35 +2165,28 @@ export const seed: SiteContent = {
                   "end": "15:45",
                   "id": 212,
                   "title": "Optimization of Surface Roughness in BEMRF of Ti6Al4V Alloy Using RSM and Machine Learning",
-                  "authors": "Fadia Naji"
+                  "authors": "Fadia Ahmed Naji"
                 },
                 {
                   "start": "15:45",
                   "end": "16:00",
-                  "id": 267,
-                  "title": "Thermal Stability and Flammability Behavior of Composite Materials Using TGA and Flammability Tests",
-                  "authors": "Aravind K"
+                  "id": 320,
+                  "title": "Smart Electric Vehicle Battery Charging Through Photovoltaic Technique for Home Energy Management System",
+                  "authors": "Vaishnavi Vijay Khedkar; Hari Kumar Naidu"
                 },
                 {
                   "start": "16:00",
                   "end": "16:15",
-                  "id": 320,
-                  "title": "Smart Electric Vehicle Battery Charging Through Photovoltaic Technique For Home Energy Management System",
-                  "authors": "Dr. Hari Naidu; Vaishnavi Khedkar"
+                  "id": 506,
+                  "title": "Experimental and Explicit-Dynamic Preliminary Crash Analysis of a Honeycomb Structured Automotive Front Car Bumper",
+                  "authors": "V. Suvarna Kumar; Mohd Viquar Mohiuddin; Mohammed Ameer Ali"
                 },
                 {
                   "start": "16:15",
                   "end": "16:30",
-                  "id": 506,
-                  "title": "Experimental and Explicit-Dynamic Crashworthiness of a Honeycomb Structured Automotive Front Car Bumper",
-                  "authors": "Suvarna Kumar Veernau; Md Viquar Mohiuddin; Mohammed Ameer Ali"
-                },
-                {
-                  "start": "16:30",
-                  "end": "16:45",
                   "id": 507,
-                  "title": "An Assessment of Glass Fiber Reinforced Composite Open Pressure Vessel using Simulation and ANOVA",
-                  "authors": "Dharam Singh; Aneesa Firdos; Khaja Azher Ali Siddiqui; Venkata Narsireddy"
+                  "title": "An Assessment of Glass Fiber Reinforced Composite Open Ends Pressure Vessel using Simulation and ANOVA",
+                  "authors": "V. Dharam Singh; Aneesa Firdos; Khaja Azher Ali Siddiqui; Venkata Narsireddy Sagili"
                 }
               ]
             }
@@ -2155,6 +2222,13 @@ export const seed: SiteContent = {
       "iso": "2026-11-21",
       "items": [
         {
+          "id": "d2-registration",
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Registration",
+          "kind": "registration"
+        },
+        {
           "id": "d2-keynote-2",
           "start": "09:30",
           "end": "10:15",
@@ -2162,13 +2236,13 @@ export const seed: SiteContent = {
           "kind": "keynote",
           "people": [
             {
-              "name": "Dr Marina Tropmann-Frick",
+              "name": "Prof. Dr.-Ing. Marina Tropmann-Frick",
               "detail": "Hamburg University of Applied Sciences, Germany",
               "role": "Keynote Speaker",
               "guest": "marina-tropmann-frick"
             }
           ],
-          "pending": "Keynote title to be announced."
+          "summary": "Rethinking Artificial Intelligence: Progress, Reliability, and Human Accountability"
         },
         {
           "id": "d2-parallel-a",
@@ -2176,7 +2250,7 @@ export const seed: SiteContent = {
           "end": "11:45",
           "title": "Parallel technical sessions",
           "kind": "technical",
-          "summary": "Four paper sessions, one of them online, in parallel with the poster presentation.",
+          "summary": "Five paper sessions, two of them online, in parallel with the poster presentation.",
           "lanes": [
             {
               "title": "Session 4",
@@ -2196,44 +2270,37 @@ export const seed: SiteContent = {
                 {
                   "start": "10:15",
                   "end": "10:30",
-                  "id": 444,
-                  "title": "Cognitive Edge-Cloud Security: A Resource-Aware IDS For IoT",
-                  "authors": "Mohammad Pasha; Reifa Zain; Nazia Tabassum; Khaleel Ur Rahman Khan; Mariyam Malik; Mohd Umar Farooq"
+                  "id": 445,
+                  "title": "Supply Chain & Material Passport Tracking: An Optimized Framework Using Merkle-AVL (M-AVL) Tree Architecture",
+                  "authors": "Khair Unnisa; Mohammad Pasha; Mohd Umar Farooq; Nazia Tabassum; Safia Khanam; Mohammed Sirajuddin"
                 },
                 {
                   "start": "10:30",
                   "end": "10:45",
-                  "id": 445,
-                  "title": "Supply Chain & Material Passport Tracking: An Optimized Framework using Merkle-AVL (M-AVL) Tree Architecture",
-                  "authors": "Mohammad Pasha; Khair Unnisa; Nazia Tabassum; Mohammed Sirajuddin; Safia Khanam; Mohd Umar Farooq"
+                  "id": 449,
+                  "title": "Blockchain-Based Trust Scoring for Adversarial Broadcast Storm Suppression in Vehicular Ad Hoc Networks",
+                  "authors": "Syeda Aashna Fathima; Mohd Umar Farooq; Mohammad Pasha"
                 },
                 {
                   "start": "10:45",
                   "end": "11:00",
-                  "id": 446,
-                  "title": "DT-FedStorm: A Digital Twin-Assisted Federated Reinforcement Learning Framework for Proactive Broadcast Storm Prevention in High-Density VANETs",
-                  "authors": "Mohammad Pasha; Syeda Umaima Amatul Mateen; Mohd Umar Farooq; Nazia Tabassum"
+                  "id": 468,
+                  "title": "A Comparative Analysis of Indirect Prompt Injection Vulnerabilities in Commercial Large Language Model Agents",
+                  "authors": "Alisha Ahmed; Sumrana Siddiqui"
                 },
                 {
                   "start": "11:00",
                   "end": "11:15",
-                  "id": 449,
-                  "title": "GNN-StormShield: Graph Attention Network and Blockchain-Based Trust Scoring for Adversarial Broadcast Storm Suppression in Vehicular Ad Hoc Networks",
-                  "authors": "Mohammad Pasha; Syeda Aashna Fathima; Mohd Umar Farooq"
+                  "id": 512,
+                  "title": "Edge-Based Smart Intravenous Infusion Monitoring System Using ESP32-CAM, TFMini-S LiDAR, and Servo-Assisted Flow Control",
+                  "authors": "Syed Shah Omer Hussaini; Arshad Mohammed; Tasneem Bano Rehman"
                 },
                 {
                   "start": "11:15",
                   "end": "11:30",
-                  "id": 468,
-                  "title": "A Comparative Analysis of Indirect Prompt Injection Vulnerabilities in Commercial Large Language Model Agents",
-                  "authors": "Alisha Ahmed"
-                },
-                {
-                  "start": "11:30",
-                  "end": "11:45",
-                  "id": 512,
-                  "title": "Edge-Based Smart Intravenous Infusion Monitoring System Using ESP32-CAM, TFMini-S LiDAR, and Servo-Assisted Flow Control",
-                  "authors": "Syed Shah Omer Hussaini"
+                  "id": 493,
+                  "title": "Applied Computational Intelligence for Next-Generation Smart Infrastructure: A Comprehensive Review of AI, Digital Twins, Edge Intelligence, and Autonomous Self-Healing Systems",
+                  "authors": "Mohammed Abbu Bakar; Ayesha Fatima"
                 }
               ]
             },
@@ -2256,43 +2323,29 @@ export const seed: SiteContent = {
                   "start": "10:15",
                   "end": "10:30",
                   "id": 136,
-                  "title": "Design and implementation of 16 bit single cycle MIPS processor",
-                  "authors": "RPVG Ashok Reddy; Thilak Sirisani; Siddavatham Vishnu Vardhan; Shaik Ayesha; Nagiripati Munendra; Shaik Ghouse Lazam"
+                  "title": "Design and Implementation of 16-bit Single Cycle MIPS Processor",
+                  "authors": "RPVG Ashok Reddy; Sirisani Thilak; S. Vishnu Vardhan; S. Ayesha; N. Munendra; S. Gouse Lazam"
                 },
                 {
                   "start": "10:30",
                   "end": "10:45",
-                  "id": 218,
-                  "title": "Design and Analysis of a Threshold Inverter Quantization Comparator in 90 nm CMOS Technology",
-                  "authors": "Chandrasekhar E; Talpa Sai Sri Charan Puvvula; Devi Keerthana Peruri; Shanthan T"
+                  "id": 237,
+                  "title": "Implementation of Enhanced 4-Bit ALU Using BNN Employing VTEAM for Advanced AI/ML Processing",
+                  "authors": "Md. Noorullah Khan; E Srinivas; Sami Ahmed; Mohd Rafeh Alaf Khan; Bushra Fatima Masih"
                 },
                 {
                   "start": "10:45",
                   "end": "11:00",
-                  "id": 230,
-                  "title": "Smart and Secure Mutual Authentication Protocol for Low-Power IoT Devices",
-                  "authors": "Madhurya Lingam; Varun Dyapa; Mani Charan Reddy Vavilla sai; Phani Vidyadhar R"
+                  "id": 287,
+                  "title": "A Hybrid Attention-Based Multi-Scale Edge U-Net for Robust Road Extraction from Satellite Images",
+                  "authors": "Subhashini D; Madhavi G; Praveena S.; Usharani G.; Jagadeeswar Reddy G.; Archana Yadav"
                 },
                 {
                   "start": "11:00",
                   "end": "11:15",
-                  "id": 237,
-                  "title": "Implementation of Enhanced 4-BIT ALU Using BNN Employing VTEAM for Advanced AI/ML Processing",
-                  "authors": "MD Noorullah Khan; E Srinivas; Sami Ahmed; Mohd Rafeh Alaf Khan; Bushra Fatima Masih"
-                },
-                {
-                  "start": "11:15",
-                  "end": "11:30",
-                  "id": 287,
-                  "title": "A Hybrid Attention-Based Multi-Scale Edge U-Net for Robust Road Extraction from Satellite Images",
-                  "authors": "Dr. Dasari Subhashini"
-                },
-                {
-                  "start": "11:30",
-                  "end": "11:45",
                   "id": 374,
                   "title": "UAV-Based Multi-Sensor Integrated Survivor Detection System for Post-Disaster Search and Rescue Operations",
-                  "authors": "Shirisha Palnati"
+                  "authors": "Palnati Shirisha; S. Sasidhar; Kothakota Bindu; Ch. Sailesh; B. Prashanth; K. Swaraja"
                 }
               ]
             },
@@ -2301,7 +2354,7 @@ export const seed: SiteContent = {
               "online": true,
               "incharge": "Mrs Rubeena Rab",
               "chair": {
-                "name": "Dr Salman Abdul Moiz",
+                "name": "Dr. Salman Abdul Moiz",
                 "detail": "UoH",
                 "guest": "moiz-m"
               },
@@ -2315,7 +2368,7 @@ export const seed: SiteContent = {
                   "end": "10:30",
                   "id": 138,
                   "title": "Design and Development of a Charge Pump for a Full-Custom Phase-Locked Loop for Bluetooth Applications using SCL180nm Technology",
-                  "authors": "Chinthareddy Satvika; Nagateja Adulapuram; Mohd. Z. Jahangir; Ponnala Srinidhi Reddy"
+                  "authors": "Satvika Chinthareddy; Nagateja Adulapuram; Mohd. Z. Jahangir; Ponnala Srinidhi Reddy"
                 },
                 {
                   "start": "10:30",
@@ -2329,19 +2382,71 @@ export const seed: SiteContent = {
                   "end": "11:00",
                   "id": 353,
                   "title": "An Explainable TabTransformer Framework for Medical Device Risk Assessment Using FDA Regulatory Records",
-                  "authors": "Sandeep Deshmukh"
+                  "authors": "Sandeep K. Deshmukh"
                 },
                 {
                   "start": "11:00",
                   "end": "11:15",
                   "id": 452,
                   "title": "Deep Hybrid Learning for Sentiment Analysis of Text Reviews",
-                  "authors": "Shubhangi Saxena; Mohammed Nadeem; Tabrez Ali Khan; Mohammed Talha"
+                  "authors": "M. Lavanya; R. Guruprasad; Srieesha Moturi; S. Surendhar; K. Ravi Kiran; M. Vineela Rani; M. Satyam Reddy M"
+                },
+                {
+                  "start": "11:15",
+                  "end": "11:30",
+                  "id": 238,
+                  "title": "FYP: A Location-Based Local Product Discovery Platform for Enhancing Local Vendor Connectivity",
+                  "authors": "Harpreet Kaur; S. MD Adeeb; Ankur Sharma; Naveen Chadha; Ankita Chadha"
+                }
+              ],
+              "room": "Microsoft Lab, Block 2"
+            },
+            {
+              "title": "Session 7",
+              "online": true,
+              "room": "Artificial Intelligence Lab, Block 2",
+              "incharge": "Mrs Ameena Tabbasum",
+              "chair": {
+                "name": "Dr. Jehad Ali",
+                "detail": "Ajou University, South Korea"
+              },
+              "coChair": {
+                "name": "Dr. S. Fouzia Sayeedunnisa",
+                "detail": "MJCET"
+              },
+              "papers": [
+                {
+                  "start": "10:15",
+                  "end": "10:30",
+                  "id": 503,
+                  "title": "Non-Functional Requirements Trade-Offs and Conflicts in Software Engineering: A Systematic Review of Multi-Objective Optimization Approaches and Decision-Making Frameworks",
+                  "authors": "Purvi Sankhe; Minakshi Ghorpade; Pratibha Prasad; Monisha Linkesh"
+                },
+                {
+                  "start": "10:30",
+                  "end": "10:45",
+                  "id": 535,
+                  "title": "Risk-Aware Adaptive Scheduling with Interpretable Decision Traces for Safety-Critical Medical Device Verification",
+                  "authors": "Sandeep K. Deshmukh"
+                },
+                {
+                  "start": "10:45",
+                  "end": "11:00",
+                  "id": 536,
+                  "title": "A Persona-Routed Prompt Enrichment Framework for LLM-Based Financial Analysis",
+                  "authors": "Dhananjay S. Naphade"
+                },
+                {
+                  "start": "11:15",
+                  "end": "11:30",
+                  "id": 295,
+                  "title": "NeuroSearch: A Neuro-Symbolic Clinical Decision Support System via Hybrid Retrieval-Augmented Generation for Mitigating Medical AI Hallucinations",
+                  "authors": "Karthik Jeyapal; Narasimhan Dasarathy"
                 }
               ]
             },
             {
-              "title": "Session 7",
+              "title": "Session 8",
               "track": "Track 4 · Applied Computational",
               "room": "Conference Room, Block 5",
               "incharge": "Mrs Razia Begum",
@@ -2351,7 +2456,7 @@ export const seed: SiteContent = {
                 "guest": "sanju-tiwari"
               },
               "coChair": {
-                "name": "Dr. Asrar Ahmed",
+                "name": "Dr. Syed Shabbeer Ahmad",
                 "detail": "MJCET"
               },
               "papers": [
@@ -2360,42 +2465,42 @@ export const seed: SiteContent = {
                   "end": "10:30",
                   "id": 436,
                   "title": "Uncertainty-Aware Explainable CNN for Brain Tumor Classification Using ResNet50, Grad-CAM, and Monte Carlo Dropout",
-                  "authors": "Mohammad Pasha; Sabina Amreen; Mohd Umar Farooq; Nazia Tabassum; Safia Khanam; Syeda Raziuddin"
+                  "authors": "Sabina Amreen; Nazia Tabassum; Mohammad Pasha; Safia Khanam; Mohd Umar Farooq; Syed Raziuddin"
                 },
                 {
                   "start": "10:30",
                   "end": "10:45",
                   "id": 448,
-                  "title": "Explainable AI-Based Multimodal Interview Assessment Using LPU-Accelerated SemanticAcoustic Fusion",
-                  "authors": "Mohammad Pasha; Rahath Sufiya; Nasir Ahmed; Mahabubul Haq Atif"
+                  "title": "Explainable AI-Based Multimodal Interview Evaluation Using Semantic–Acoustic Fusion with Groq-Accelerated LLM Inference",
+                  "authors": "Rahath Sufiya; Mohammad Pasha; Nasir Ahmed; Mahabubul Haq Atif"
                 },
                 {
                   "start": "10:45",
                   "end": "11:00",
                   "id": 491,
-                  "title": "Deep Learning Methods for Traffic Violation Detection: A Review for Smart Road Safety Solutions",
-                  "authors": "Shubhangi Saxena; Mohammed Nadeem; Tabrez Ali Khan; Mohammed Talha"
+                  "title": "Deep Learning Methods for Traffic Violation Detection- A Review for Smart Road Safety Solutions",
+                  "authors": "Shubhangi Saxena; Mohammed Tabrez Ali Khan; Mohammed Nadeem; Mohammed Talha"
                 },
                 {
                   "start": "11:00",
                   "end": "11:15",
-                  "id": 493,
-                  "title": "Applied Computational Intelligence for Next-Generation Smart Infrastructure: A Comprehensive Review of AI, Digital Twins, Edge Intelligence, and Autonomous Self-Healing Systems",
-                  "authors": "Mohammed Abbu Bakar; Ayesha Fatima"
+                  "id": 446,
+                  "title": "DT-FedStorm: A Digital Twin-Assisted Federated Reinforcement Learning Framework for Proactive Broadcast Storm Prevention in High-Density VANETs",
+                  "authors": "Syeda Umaima Amatul Mateen; Mohammad Pasha; Mohd Umar Farooq"
                 },
                 {
                   "start": "11:15",
                   "end": "11:30",
-                  "id": 500,
-                  "title": "Toward Earlier Referral: Sequential Risk-Trajectory Modeling for ASHA Collected Antenatal Care Data in Low-Resource Settings",
-                  "authors": "Aayaan Shahwaiz Shaik Mohammed; Afiya Fatima; Vijayalata Y"
+                  "id": 258,
+                  "title": "Adaptive Multi-Objective Optimization for Engineering Management Systems: A Hybrid Lyapunov–Pareto Framework with Observer-Based Disturbance Compensation and Risk-Constrained Resource Allocation",
+                  "authors": "Manish Gupta; Kesava Reddy Chirra"
                 },
                 {
                   "start": "11:30",
                   "end": "11:45",
-                  "id": 503,
-                  "title": "Non functional requirements trade-offs and conflicts in software engineering: a systematic review of multi objective optimization approaches and decision making frameworks",
-                  "authors": "Purvi Sankhe; Minakshi Ghorpade; Monisha Linkesh; Pratibha Prasad"
+                  "id": 283,
+                  "title": "Novel Fuzzy mRMR–Guided Binary Rain Optimizer for Accurate Cancer Prediction",
+                  "authors": "Bibhuprasad Sahu; Swagatika Dalai; Abhaya Kumar Panda; Amrutanshu Panigrahi; Abhilash Pati; P. V. Vinitha"
                 }
               ]
             },
@@ -2432,67 +2537,8 @@ export const seed: SiteContent = {
           "end": "13:30",
           "title": "Parallel technical sessions",
           "kind": "technical",
-          "summary": "Second block of parallel paper sessions, alongside the poster presentation.",
+          "summary": "Session 9 (Track 2), alongside the poster presentation.",
           "lanes": [
-            {
-              "title": "Session 8",
-              "track": "Track 4 · Applied Computational",
-              "room": "Room 1107, Block 1",
-              "incharge": "Ms. Syeda Shaista Naqvi",
-              "chair": {
-                "name": "Dr. Sanju Tiwari",
-                "detail": "Sharda University, Noida",
-                "guest": "sanju-tiwari"
-              },
-              "coChair": {
-                "name": "Dr. Syed Shabbeer Ahmad",
-                "detail": "MJCET"
-              },
-              "papers": [
-                {
-                  "start": "12:00",
-                  "end": "12:15",
-                  "id": 82,
-                  "title": "LegalBuddy: A Retrieval-augmented Multilingual AI Framework for Civil Law Document Understanding",
-                  "authors": "RPVG Ashok Reddy; Thilak Sirisani; Siddavatham Vishnu Vardhan; Shaik Ayesha; Nagiripati Munendra; Shaik Ghouse Lazam"
-                },
-                {
-                  "start": "12:15",
-                  "end": "12:30",
-                  "id": 238,
-                  "title": "FYP: A Location-Based Local Product Discovery Platform for Enhancing Local Vendor Connectivity",
-                  "authors": "Dr. Harpreet Kaur; MD Adeeb; Ankur Sharma; Naveen Chadda; Ankita Chadda"
-                },
-                {
-                  "start": "12:30",
-                  "end": "12:45",
-                  "id": 258,
-                  "title": "Adaptive Multi-Objective Optimization for Engineering Management Systems: A Hybrid Lyapunov–Pareto Framework With Observer-Based Disturbance Compensation and Risk-Constrained Resource Allocation",
-                  "authors": "Manish Gupta"
-                },
-                {
-                  "start": "12:45",
-                  "end": "13:00",
-                  "id": 283,
-                  "title": "Novel Fuzzy mRMR–Guided Binary Rain Optimizer for Accurate Cancer Prediction",
-                  "authors": "Bibhuprasad Sahu; Swagattika Dalai; Abhaya Kumar Panda; Amrutanshu Panigrahi; Abhilash Pati; P.V. Vinitha"
-                },
-                {
-                  "start": "13:00",
-                  "end": "13:15",
-                  "id": 295,
-                  "title": "NeuroSearch: A Neuro-Symbolic Clinical Decision Support System via Hybrid Retrieval-Augmented Generation for Mitigating Medical AI Hallucinations",
-                  "authors": "Karthik Jeyapal; Narasimhan Dasarathy"
-                },
-                {
-                  "start": "13:15",
-                  "end": "13:30",
-                  "id": 314,
-                  "title": "Ancient Tamil Inscription Recognition Using a Hybrid CNN–Transformer Deep Learning Framework",
-                  "authors": "Omana J"
-                }
-              ]
-            },
             {
               "title": "Session 9",
               "track": "Track 2 · Microelectronics",
@@ -2513,42 +2559,42 @@ export const seed: SiteContent = {
                   "end": "12:15",
                   "id": 391,
                   "title": "Approximate 4:2 Compressors for Energy-Efficient Edge-AI Multipliers on the Zynq-7000 FPGA",
-                  "authors": "Kazi Nikhat Parvin Murtujaali"
+                  "authors": "Kazi Nikhat Parvin; K. Bhavana"
                 },
                 {
                   "start": "12:15",
                   "end": "12:30",
                   "id": 392,
                   "title": "Energy-Efficient AES-256 Architecture for Secure Communication in Low-Power IoT and Embedded Systems",
-                  "authors": "Dr. Vandana; M Nithin; J Yamani; K Nandini; V Harigopal"
+                  "authors": "M. Nitin; B Vandana; J. Yamani; K. Nandini; V. Hari Gopal"
                 },
                 {
                   "start": "12:30",
                   "end": "12:45",
                   "id": 411,
                   "title": "Design of a High-Throughput Parallel Compute-In-Memory Architecture for Multi-Bitwise Operations with Popcount-Based Similarity Detection",
-                  "authors": "Chevula Sivamani; Dharmini Vikas; Byagari Panav Paartha; Rajendar Sandiri"
+                  "authors": "Chevula Sivamani; Byagari Panav Paartha; Dharmini Vikas; Rajendar Sandiri"
                 },
                 {
                   "start": "12:45",
                   "end": "13:00",
                   "id": 422,
                   "title": "Harris Hawks Optimization-Based 2-D FIR Filter with CSD/CSE Multipliers for Efficient VLSI Design",
-                  "authors": "Venkata Krishna Odugu; Harish Gade; Anirudh Reddy R; Merina Jaladi; Bapuji Banothu"
+                  "authors": "Venkata Krishna Odugu; Merina Jaladi; Harish Babu Gade; Bapuji Banothu; R. Anirudh Reddy"
                 },
                 {
                   "start": "13:00",
                   "end": "13:15",
                   "id": 504,
                   "title": "A Review of Ultra-Low-Jitter Phase Locked Loop Architectures for RF, mmWave, and 5G Systems",
-                  "authors": "Subhanvali Shaik; G.M Anitha Priyadarshini; S Thulsi Prasad"
+                  "authors": "Subhanvali Shaik; G. M. Anitha Priyadarshini; S. Thulsi Prasad"
                 },
                 {
                   "start": "13:15",
                   "end": "13:30",
                   "id": 527,
                   "title": "A Compact 2-Bit Reconfigurable Intelligent Surface with Phase Control for Ka-Band Wireless Communications",
-                  "authors": "Shaik Asrar Ulhaq; Mohammed Abdul Raheem Khan; Mohammed Khaja Uddin Ahmed; Mohammed Abdul Haseeb; Nazeerunnisa Qureshey"
+                  "authors": "Shaik Asrar Ul Haq; Mohammed Abdul Haseeb; Mohammed Abdul Raheem Khan; Nazeerunnisa Qureshey; Mohammed Khaja Ziayanuddin Ahmed; Yusra Asif Gavandi"
                 }
               ]
             },
@@ -2587,19 +2633,40 @@ export const seed: SiteContent = {
           "kind": "panel",
           "people": [
             {
-              "name": "Mr N Venkatesh",
+              "name": "Mr. N. Venkatesh",
               "detail": "Secretary, IEEE Hyderabad Section & Sr. Director, Silicon Labs, Hyderabad",
-              "role": "Panellist",
-              "guest": "n-venkatesh"
+              "guest": "n-venkatesh",
+              "role": "Panellist"
+            },
+            {
+              "name": "Mr. Bala Prasad Peddigari",
+              "detail": "Vice Chair, IEEE Hyderabad Section",
+              "guest": "bala-prasad-peddigari",
+              "role": "Panellist"
             },
             {
               "name": "Dr. Krishna Kanth Avalur",
               "detail": "CTO, MOSart Semiconductors, Hyderabad, Telangana",
-              "role": "Panellist",
-              "guest": "krishna-kanth-avalur"
+              "guest": "krishna-kanth-avalur",
+              "role": "Panellist"
+            },
+            {
+              "name": "Mr. Sreenivas Jasti",
+              "detail": "Treasurer, IEEE Hyderabad Section; Delivery Head & Head, Program Management Office India, Communications, Media & Information Services",
+              "guest": "sreenivas-jasti",
+              "role": "Panellist"
+            },
+            {
+              "name": "Mr. Maruthi Rao",
+              "detail": "IEEE Hyderabad Section",
+              "role": "Moderator"
+            },
+            {
+              "name": "Mr. Mohammed Azam",
+              "detail": "Software Engineer, e2open; Secretary, IEEE Young Professionals, Hyderabad Section",
+              "role": "Coordinator"
             }
-          ],
-          "pending": "Panel topic and further panellists to be confirmed."
+          ]
         },
         {
           "id": "d2-valedictory",
@@ -2610,25 +2677,42 @@ export const seed: SiteContent = {
           "summary": "Closing session of ICCMM-26.",
           "people": [
             {
+              "name": "Mr. Shaheed Hassan",
+              "detail": "Founder & CEO, AIILA Innovations Private Limited, Hyderabad",
+              "role": "Chief Guest",
+              "guest": "shaheed-hassan"
+            },
+            {
+              "name": "Mr. Bala Prasad Peddigari",
+              "detail": "Vice Chair, IEEE Hyderabad Section",
+              "guest": "bala-prasad-peddigari",
+              "role": "Guest of Honour"
+            },
+            {
               "name": "Mr. Syed Aamer Javeed",
               "detail": "Joint Secretary, SUES",
               "role": "Guest of Honour",
               "guest": "syed-aamer-javeed"
             },
             {
-              "name": "Mr N Venkatesh",
+              "name": "Mr. N. Venkatesh",
               "detail": "Secretary, IEEE Hyderabad Section & Sr. Director, Silicon Labs, Hyderabad",
-              "role": "Distinguished Guest",
-              "guest": "n-venkatesh"
+              "guest": "n-venkatesh",
+              "role": "Distinguished Guest"
             },
             {
               "name": "Dr. Krishna Kanth Avalur",
               "detail": "CTO, MOSart Semiconductors, Hyderabad, Telangana",
-              "role": "Distinguished Guest",
-              "guest": "krishna-kanth-avalur"
+              "guest": "krishna-kanth-avalur",
+              "role": "Distinguished Guest"
+            },
+            {
+              "name": "Mr. Sreenivas Jasti",
+              "detail": "Treasurer, IEEE Hyderabad Section; Delivery Head & Head, Program Management Office India, Communications, Media & Information Services",
+              "guest": "sreenivas-jasti",
+              "role": "Distinguished Guest"
             }
-          ],
-          "pending": "Chief guest to be confirmed."
+          ]
         },
         {
           "id": "d2-high-tea",
@@ -2642,9 +2726,7 @@ export const seed: SiteContent = {
   ],
   "paperGuideline": "Each paper has a 15-minute slot: 12 minutes of presentation and 3 minutes of questions. Slides should focus on the major contribution.",
   "scheduleGaps": [
-    "Keynote and panel discussion titles",
-    "Track for the online Session 6",
-    "Chief guest of the valedictory session"
+    "Panel discussion topic"
   ],
   "pages": {
     "about": {

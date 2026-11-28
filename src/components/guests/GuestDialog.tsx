@@ -46,6 +46,12 @@ export function GuestDialog({ id, onClose }: { id: string | null; onClose: () =>
             <p className="gdlg-org">{g.organization}</p>
             {g.location && <p className="gdlg-loc"><svg className="loc-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" /><circle cx="12" cy="10" r="2.3" /></svg>{g.location}</p>}
             {g.bio ? <p className="gdlg-bio">{g.bio}</p> : <p className="gdlg-bio is-pending">Biography to be announced.</p>}
+            {g.talk && (
+              <div className="gdlg-talk">
+                <p className="label">Keynote talk</p>
+                <p className="gdlg-talk-title">{g.talk.title}</p>
+              </div>
+            )}
             {g && roles.length === 0 && keynoteIds.includes(g.id) && (
               <div className="gdlg-roles">
                 <p className="label">At ICCMM-26</p>

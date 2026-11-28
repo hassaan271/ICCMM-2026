@@ -117,7 +117,7 @@ const guestPhoto: Field = { t: 'photo', label: 'Portrait photo', nullable: true,
 
 const guestField = obj({
   id: s('Profile ID', { required: true, pattern: ID_PATTERN, patternHelp: ID_HELP, half: true }),
-  category: { t: 'select', label: 'Category', options: [{ value: 'inaugural', label: 'Inaugural' }, { value: 'ieee', label: 'IEEE Hyderabad Section' }, { value: 'academic', label: 'Faculty / academic' }], required: true, half: true },
+  category: { t: 'select', label: 'Category', options: [{ value: 'inaugural', label: 'Inaugural' }, { value: 'ieee', label: 'IEEE Hyderabad Section' }, { value: 'academic', label: 'Faculty / academic' }, { value: 'industry', label: 'Industry' }], required: true, half: true },
   placeholder: { t: 'bool', label: 'Placeholder (guest to be announced)', opt: true, help: 'Shows an empty portrait plate with no text. Untick once the guest is known.' },
   honorific: s('Honorific', { nullable: true, half: true, help: 'e.g. "Dr.", "Prof.", "Janab"' }),
   name: s('Name', { half: true }),
@@ -125,6 +125,10 @@ const guestField = obj({
   organization: s('Organisation'),
   location: s('Location', { opt: true, help: 'City and country, shown with a pin icon' }),
   bio: ta('Biography', { nullable: true, rows: 5, max: 4000 }),
+  talk: obj({
+    title: s('Talk title', { required: true }),
+    abstract: ta('Abstract', { opt: true, rows: 6, max: 4000 }),
+  }, { label: 'Keynote talk', opt: true, nullable: true, help: 'For keynote speakers: shown on the Speakers page and in the profile' }),
   photo: guestPhoto,
   roles: {
     t: 'list', label: 'Programme roles', itemLabel: 'Role', titleKey: (r) => r.label || r.item || 'Role',
@@ -172,6 +176,7 @@ export const sections: SectionDef[] = [
           { value: 'inaugural', label: 'Inaugural', test: (g) => g.category === 'inaugural' },
           { value: 'ieee', label: 'IEEE Hyderabad Section', test: (g) => g.category === 'ieee' },
           { value: 'academic', label: 'Faculty / academic', test: (g) => g.category === 'academic' },
+          { value: 'industry', label: 'Industry', test: (g) => g.category === 'industry' },
         ] },
         { label: 'Status', options: [
           { value: 'confirmed', label: 'Confirmed', test: (g) => !g.placeholder },
@@ -193,7 +198,7 @@ export const sections: SectionDef[] = [
     key: 'guestCategories', label: 'Guest categories', group: 'People', kind: 'form', shownOn: ['guests.html'],
     description: 'Names and intros of the guest categories.',
     field: { t: 'list', label: 'Categories', itemLabel: 'Category', titleKey: 'title', of: obj({
-      id: { t: 'select', label: 'Category', options: [{ value: 'inaugural', label: 'inaugural' }, { value: 'ieee', label: 'ieee' }, { value: 'academic', label: 'academic' }], required: true, half: true },
+      id: { t: 'select', label: 'Category', options: [{ value: 'inaugural', label: 'inaugural' }, { value: 'ieee', label: 'ieee' }, { value: 'academic', label: 'academic' }, { value: 'industry', label: 'industry' }], required: true, half: true },
       title: s('Title', { half: true }), accent: s('Accent'), intro: ta('Intro', { rows: 2 }),
     }) },
   },

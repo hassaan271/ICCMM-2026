@@ -27,6 +27,13 @@ function Keynote({ g, i }: { g: Guest; i: number }) {
         <h3 className="kn-name" id={`kn-${g.id}`} data-reveal="">{displayName(g)}</h3>
         <p className="kn-role" data-reveal=""><Designation g={g} /><span className="kn-org">{g.organization}</span>{g.location && <span className="kn-loc"><svg className="loc-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" /><circle cx="12" cy="10" r="2.3" /></svg>{g.location}</span>}</p>
         {g.bio ? <p className="kn-bio" data-reveal="">{g.bio}</p> : <p className="kn-bio is-pending" data-reveal="">Biography and keynote title to be announced.</p>}
+        {g.talk && (
+          <div className="kn-talk" data-reveal="">
+            <p className="label">Keynote talk</p>
+            <h4 className="kn-talk-title">{g.talk.title}</h4>
+            {g.talk.abstract && <p className="kn-talk-abs">{g.talk.abstract}</p>}
+          </div>
+        )}
         {also.length > 0 && <p className="kn-also" data-reveal="">Also {also.map((r) => `${r.label} · ${r.itemTitle}`).join('; ')}.</p>}
         {!slot && <p className="kn-also" data-reveal="">Keynote session time to be announced.</p>}
         {slot && <div className="actions" data-reveal=""><a className="link-arrow" href={href('programme', slot.item)}>{slot.itemTitle} in the programme →</a></div>}

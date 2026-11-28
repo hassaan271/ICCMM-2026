@@ -1,10 +1,26 @@
 # Content to confirm with the organisers
 
-Sources: `Guest Info.docx` and `Conference Schedule for Day1&2-29th Oct.docx`. Where the two disagree, the site either uses the neutral wording below or leaves the item out until it's confirmed.
+Sources: `Guest Info.docx` and `Conference Schedule for Day1&2-29th Oct.docx`, then the final souvenir `Souvenir Final for Print.docx` (Nov 2026), which supersedes both. Where documents disagree, the site either uses the neutral wording below or leaves the item out until it's confirmed.
 
-## Guests excluded from the published line-up
+## Final souvenir (Nov 2026)
 
-The schedule lists these three, but Guest Info marks them **NO**. They're left off the Guests page, and the Event Flow page leaves their names out of the slots below:
+The site now follows the souvenir's programme, session sheets and list of abstracts. Open points:
+
+| Item | What the souvenir says | What the site shows |
+|---|---|---|
+| Session 2 time (Day 1) | Programme table: Sessions 1 and 2 together at 2:00 to 3:30 PM. Session 2's own sheet: 3:30 to 5:00 PM. | 2:00 to 3:30 PM, as in the programme table and the earlier organiser instruction. Please confirm. |
+| Mr. Shaheed Hassan (Valedictory Chief Guest) | Programme: "Founder, CEO, AIILA Innovations Private Limited". Bio: "Co-Founder and Chief Operating Officer of Aiila Innovations". | "Founder & CEO" (programme wording); bio otherwise as supplied. No photo yet. |
+| Sri Navin Mittal | Bio gives a date of birth and "since 28/10/2026". | Bio published without the date of birth and the "since" date. No photo yet. |
+| Session 4 track | Programme table says Track 4; the session sheet says Track I. | Track 1, as on the sheet (its papers are Track I papers). |
+| Paper 449 title | Session sheet: "GNN-StormShield: Graph Attention Network and Blockchain-Based ...". List of abstracts: "Blockchain-Based Trust Scoring ...". | The list of abstracts title (paper titles and authors follow the list of abstracts throughout). |
+| Papers withdrawn | IDs 13, 82, 218, 230, 267, 271, 314 and 315 are not in the souvenir. | Removed. 46 papers in 9 sessions. |
+| Dr. Jehad Ali (Session 7 chair, online) | Named in the programme; no profile in the souvenir. | Name and affiliation on Event Flow only, no guest card. |
+| Photos needed | Mr. Shaheed Hassan, Mr. Bala Prasad Peddigari, Mr. Sreenivas Jasti, Sri Navin Mittal. | "Portrait to follow". |
+
+
+## Guests excluded from the published line-up (resolved)
+
+Resolved by the final souvenir: Mr. Sreenivas Jasti and Mr. Bala Prasad Peddigari are back in the panel and valedictory with bios, and Mr. Shaheed Hassan is the valedictory Chief Guest. Previously the schedule listed these three, but Guest Info marked them **NO**. They're left off the Guests page, and the Event Flow page leaves their names out of the slots below:
 
 | Person | Schedule slot affected |
 |---|---|
@@ -18,12 +34,12 @@ The schedule lists these three, but Guest Info marks them **NO**. They're left o
 |---|---|---|
 | Dr. Merugu Laxmi vs Dr. Merugu Lakshminarayana | The updated Guest Info.pdf (Nov 2026) lists only Dr. Merugu Lakshminarayana. | Resolved: Lakshminarayana only. |
 | M. G. P. L. Narayana | "Dr." in the IEEE table and schedule, "Mr." in the Inaugural table. Listed twice in Guest Info. | One consolidated profile, shown without an honorific. |
-| Dr. Moiz M. | Name looks incomplete. The schedule's Session 6 chair is "Dr Salman Abdul Moiz, UoH". | "Dr. Moiz M." on the Guests page, the schedule name on Event Flow, and the two are linked as the same person. Please confirm. |
+| Dr. Moiz M. | Name looks incomplete. The schedule's Session 6 chair is "Dr Salman Abdul Moiz, UoH". | Resolved by the souvenir: "Dr. Salman Abdul Moiz" everywhere. |
 | Dr. Y. Vijayalatha Reddy | Spelling confirmed by the organisers in Stage 8. | "Dr. Y. Vijayalatha Reddy" everywhere. |
 | Dr. K. Jaya Sankar | The schedule says "K. Jaya Shankar". | Each document's spelling where it's used. |
 | Dr. Thirmal | The bio says "Dr. Thurman" (typo). | Corrected to "Dr. C. Thirmal". |
 | Dr. R. Sridevi | Full name confirmed by the organisers in Stage 8. | "Dr. R. Sridevi" everywhere. |
-| Mr. Syed Omer Javeed | Guest Info: designation to be confirmed. Schedule: "Treasurer, SUES". | "Designation to be confirmed". |
+| Mr. Syed Omer Javeed | Guest Info: designation to be confirmed. Schedule and souvenir: "Treasurer, SUES". Inaugural invitation: "I/c Treasurer, SUES". | "Treasurer, SUES". |
 | Dr. C. Thirmal, Dr. Moiz M., Dr. R. Sridevi, Dr. Sanju Tiwari, Dr. M. A. Jabbar, Dr. Y. Vijayalatha Reddy, Dr. K. Jaya Sankar, Dr. Jyoti Singhai | Designation "to be confirmed" (some bios do say "Professor"). | "Designation to be confirmed"; bios as supplied. |
 | Dr. Krishna Kanth Avalur | Table: "MOSart Semiconductors". Bio: "MOSart Labs". | As supplied. |
 | Dr. Arshad Mohammed (Poster Presentation) | Affiliation printed as "SUKHU" / "SUKHHU". | "Affiliation to be confirmed". |
@@ -40,4 +56,4 @@ The schedule lists these three, but Guest Info marks them **NO**. They're left o
 
 ## Schedule details not yet issued
 
-Halls and rooms, paper lists for each session, keynote and panel titles, tracks for the online Sessions 6 and 9, and the valedictory chief guest. Day 1 also has no entry between 5:30 PM and 6:00 PM. These gaps were listed at the bottom of the Event Flow page; that section has been removed at the organisers' request, so they are tracked here only.
+Resolved by the souvenir: rooms, paper lists, keynote titles and the valedictory chief guest. Still open: the panel discussion topic. Day 1 also has no entry between 5:30 PM and 6:00 PM. These gaps were listed at the bottom of the Event Flow page; that section has been removed at the organisers' request, so they are tracked here only.

@@ -69,6 +69,10 @@
 .kn-role > .kn-loc { margin-top: 6px; }
 .kn-bio { color: var(--graphite); max-width: 58ch; font-size: 1.04rem; }
 .kn-also { margin-top: 14px; max-width: 58ch; font-size: 0.95rem; color: var(--muted); }
+.kn-talk { margin-top: 22px; max-width: 60ch; padding-left: 18px; border-left: 2px solid var(--blue); }
+.kn-talk .label { margin-bottom: 6px; }
+.kn-talk-title { font-family: var(--font-serif); font-style: italic; font-weight: 400; font-size: clamp(1.3rem, 1.8vw, 1.6rem); line-height: 1.22; letter-spacing: -0.01em; color: var(--ink); text-wrap: balance; }
+.kn-talk-abs { margin-top: 10px; font-size: 0.95rem; line-height: 1.6; color: var(--muted); }
 .kn .actions { align-items: center; gap: 12px 28px; }
 @media (max-width: 900px) { .kn { grid-template-columns: minmax(0, 1fr); } .kn--flip .kn-photo { order: 0; } .kn-photo { max-width: 440px; } }
 
@@ -166,6 +170,9 @@
 .gdlg-role.is-pending { font-weight: 450; color: var(--muted); }
 .gdlg-org { color: var(--muted); padding-bottom: 14px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
 .gdlg-bio { color: var(--graphite); max-width: 60ch; }
+.gdlg-talk { margin-top: 14px; padding-left: 14px; border-left: 2px solid var(--blue); }
+.gdlg-talk .label { margin-bottom: 4px; }
+.gdlg-talk-title { font-family: var(--font-serif); font-style: italic; font-size: 1.2rem; line-height: 1.25; color: var(--ink); }
 .gdlg-roles { margin-top: 14px; }
 .gdlg-roles .label { margin-bottom: 8px; }
 .gdlg-roles ul { display: grid; gap: 8px; }
